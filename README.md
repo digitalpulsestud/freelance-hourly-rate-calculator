@@ -29,3 +29,7 @@ MIT. Use it, fork it, ship it in your own stack.
 
 - [Freelance Invoice Ledger](https://github.com/digitalpulsestud/freelance-invoice-ledger) - track what you are owed
 - [invoice-chaser-mini](https://github.com/digitalpulsestud/invoice-chaser-mini) - the 5-rung chase ladder as a CLI, drafts the reminder email
+
+## Also from this store
+
+- **client-profit-audit** — which projects actually made money? Post-project audit CSV in one command: [github.com/digitalpulsestud/client-profit-audit](https://github.com/digitalpulsestud/client-profit-audit)
